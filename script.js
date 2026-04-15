@@ -66,13 +66,15 @@ function vizForCard(card) {
       return wrap;
     }
     case 'bars': {
-      wrap.appendChild(createBarRows(card.viz.bars));
-      const quote = document.createElement('div');
-      quote.className = 'feature-quote';
-      quote.textContent = card.viz.quote;
-      wrap.appendChild(quote);
-      return wrap;
-    }
+  wrap.appendChild(createBarRows(card.viz.bars));
+  if (card.viz.quote) {
+    const quote = document.createElement('div');
+    quote.className = 'feature-quote';
+    quote.textContent = card.viz.quote;
+    wrap.appendChild(quote);
+  }
+  return wrap;
+}
     case 'ladder': {
       const ladder = document.createElement('div');
       ladder.className = 'ladder';
