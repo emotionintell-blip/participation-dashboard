@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Дашборд участия по итогам первого вебинара для журналистов и блогеров Центральной Азии." />
+  <title>Как участвовали журналисты на первом вебинаре</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <main id="main" class="page">
+    <section class="hero wrap">
+      <div class="hero__text reveal">
+        <p class="eyebrow" id="hero-kicker"></p>
+        <h1 id="hero-title"></h1>
+        <p class="hero__subtitle" id="hero-subtitle"></p>
+        <p class="hero__speakers" id="hero-speakers"></p>
+        <div class="hero__chips" id="hero-chips"></div>
+      </div>
+      <div class="hero__art reveal" aria-hidden="true">
+        <svg viewBox="0 0 520 420" class="hero-svg" role="presentation">
+          <path class="flow" d="M36 220c58-66 102-95 160-98 58-3 82 35 132 49 52 15 96 6 156-45"/>
+          <g class="icon-set icon-set--sticky" transform="translate(44 182)">
+            <rect x="0" y="0" rx="14" ry="14" width="76" height="56"></rect>
+            <line x1="14" y1="18" x2="58" y2="18"></line>
+            <line x1="14" y1="30" x2="50" y2="30"></line>
+            <line x1="14" y1="42" x2="40" y2="42"></line>
+          </g>
+          <g class="icon-set icon-set--bird" transform="translate(140 94)">
+            <path d="M18 50c20-30 36-42 64-34-12 5-20 14-24 26 24-8 46-7 68 12-24 1-42 10-56 26-17 20-38 28-64 18 8-5 12-11 12-18z"></path>
+            <circle cx="64" cy="22" r="2.8"></circle>
+          </g>
+          <g class="icon-set icon-set--cursor" transform="translate(230 130)">
+            <path d="M0 0l34 68 10-20 18 24 14-10-18-24 20-7z"></path>
+            <line x1="88" y1="44" x2="120" y2="44"></line>
+            <line x1="104" y1="28" x2="104" y2="60"></line>
+          </g>
+          <g class="icon-set icon-set--scroll" transform="translate(304 210)">
+            <path d="M0 8c0-4 4-8 9-8h54c8 0 14 6 14 14v58c0 6-5 11-11 11H23c-13 0-23-10-23-23z"></path>
+            <line x1="18" y1="22" x2="58" y2="22"></line>
+            <line x1="18" y1="36" x2="58" y2="36"></line>
+            <line x1="18" y1="50" x2="48" y2="50"></line>
+          </g>
+          <g class="icon-set icon-set--loupe" transform="translate(390 150)">
+            <circle cx="32" cy="32" r="25"></circle>
+            <line x1="50" y1="50" x2="80" y2="80"></line>
+            <line x1="20" y1="26" x2="42" y2="26"></line>
+            <line x1="20" y1="38" x2="36" y2="38"></line>
+          </g>
+          <g class="icon-set icon-set--report" transform="translate(424 84)">
+            <rect x="0" y="0" width="62" height="78" rx="10"></rect>
+            <line x1="14" y1="22" x2="48" y2="22"></line>
+            <line x1="14" y1="36" x2="44" y2="36"></line>
+            <circle cx="22" cy="58" r="7"></circle>
+            <line x1="34" y1="58" x2="50" y2="58"></line>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="wrap section section--cards">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Дашборд участия</p>
+        <h2>6 коротких примеров: что делали участники и что из этого вышло</h2>
+      </div>
+      <div class="card-grid" id="cards"></div>
+    </section>
+
+    <section class="wrap section">
+      <div class="summary reveal">
+        <p class="eyebrow">Итог</p>
+        <h2 id="summary-title"></h2>
+        <p id="summary-text"></p>
+        <p class="summary__tail" id="summary-tail"></p>
+      </div>
+    </section>
+  </main>
+
+  <template id="card-template">
+    <article class="dash-card reveal">
+      <div class="dash-card__topline">
+        <span class="dash-card__number"></span>
+        <span class="dash-card__mini"></span>
+      </div>
+      <div class="dash-card__head">
+        <div>
+          <h3 class="dash-card__title"></h3>
+          <p class="dash-card__action"></p>
+        </div>
+        <div class="dash-card__illustration" aria-hidden="true"></div>
+      </div>
+      <div class="dash-card__result-block">
+        <p class="dash-card__label">Результат</p>
+        <div class="dash-card__result"></div>
+      </div>
+      <div class="dash-card__viz"></div>
+      <div class="dash-card__meaning-block">
+        <p class="dash-card__label">Что это показывает</p>
+        <p class="dash-card__meaning"></p>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
